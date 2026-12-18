@@ -1,0 +1,25 @@
+#firmware build files
+*.bin
+*.hex
+*.elf
+*.o
+*.d
+*.su
+*.cyclo
+*.map
+
+#Qt files
+*.autosave
+*.list
+*.debug
+*.pro.user*
+*.Debug
+*.Release
+
+#exec files
+*.dll
+*.exe
+
+#ide folders
+.metadata
+.settings
